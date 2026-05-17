@@ -1,0 +1,146 @@
+.contact-page {
+  padding: 40px 4vw;
+  min-height: calc(100vh - 72px);
+  background-color: var(--bg-main);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 48px;
+}
+
+@media (min-width: 768px) {
+  .contact-page {
+    grid-template-columns: 1fr 1fr;
+    padding: 80px 4vw;
+    align-items: center;
+  }
+}
+
+.contact-info-col {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.contact-title {
+  font-family: var(--font-anton);
+  font-size: 48px;
+  color: var(--text-cream);
+  margin: 0;
+  line-height: 1.1;
+}
+
+.contact-items {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.contact-icon-wrapper {
+  margin-top: 2px;
+}
+
+.contact-item-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact-item-text {
+  font-family: var(--font-inter);
+  font-size: 16px;
+  color: var(--text-cream);
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-family: var(--font-inter);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.status-open {
+  background-color: rgba(37, 211, 102, 0.2);
+  color: #25D366;
+}
+
+.status-closed {
+  background-color: rgba(178, 34, 34, 0.2);
+  color: var(--accent-red);
+}
+
+.contact-whatsapp-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background-color: #25D366;
+  color: white;
+  width: 100%;
+  padding: 16px;
+  border-radius: 4px;
+  font-family: var(--font-anton);
+  font-size: 16px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: opacity 200ms ease;
+  margin-top: 16px;
+}
+
+@media (min-width: 768px) {
+  .contact-whatsapp-btn {
+    width: fit-content;
+    padding: 16px 48px;
+  }
+}
+
+.contact-whatsapp-btn:hover {
+  opacity: 0.9;
+}
+
+.contact-socials {
+  display: flex;
+  gap: 24px;
+  margin-top: 16px;
+}
+
+.contact-social-link {
+  color: var(--text-cream);
+  opacity: 0.7;
+  transition: all 200ms ease;
+}
+
+.contact-social-link:hover {
+  color: var(--accent-red);
+  opacity: 1;
+}
+
+.contact-image-col {
+  height: 300px;
+  width: 100%;
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  .contact-image-col {
+    height: 500px;
+  }
+}
+
+.contact-image-col img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(1.2) brightness(0.9);
+}

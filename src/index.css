@@ -1,0 +1,101 @@
+:root {
+  --bg-main: #111111;
+  --bg-card: #1A1208;
+  --accent-red: #B22222;
+  --accent-orange: #E36B1F;
+  --grilled-brown: #6B3F2A;
+  --text-cream: #F4E7D3;
+  
+  --font-anton: 'Anton', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-cream);
+  font-family: var(--font-inter);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6, .anton-title {
+  font-family: var(--font-anton);
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+input, textarea {
+  font-family: inherit;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUpFade {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulseReady {
+  0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.188); }
+  50% { box-shadow: 0 0 0 8px rgba(37, 211, 102, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+@keyframes bounceSoft {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+
+.animate-fade-in { animation: fadeIn 300ms ease-in-out forwards; }
+.animate-slide-up { animation: slideUpFade 500ms ease-out forwards; }
+.animate-pulse-ready { animation: pulseReady 1500ms ease-in-out infinite; }
+.animate-bounce-soft { animation: bounceSoft 2s infinite; }
+
+/* Utilities */
+.text-cream { color: var(--text-cream); }
+.text-red { color: var(--accent-red); }
+.text-orange { color: var(--accent-orange); }
+
+.bg-main { background-color: var(--bg-main); }
+.bg-card { background-color: var(--bg-card); }
+.bg-red { background-color: var(--accent-red); }
+.bg-brown { background-color: var(--grilled-brown); }
+
+/* Scrollbar customization */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-main);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--grilled-brown);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-red);
+}
